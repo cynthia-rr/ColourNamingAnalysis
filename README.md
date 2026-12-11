@@ -1,0 +1,4 @@
+# A Cool Phenomenon: Communicative Need and Uncertainty in Colour Naming of Warm-Toned and Cool-Toned Colours
+
+## Abstract
+The efficient communication hypothesis suggests that a language’s colour naming system reflects the communicative needs of its speakers. Following research that suggests important objects tend to have warm colours, this paper investigates if warm colours are communicated with less uncertainty than cool colours using data from the World Colour Survey. The findings suggest a warm-cool effect on surprisal, supporting the efficient communication hypothesis. However, there is not a strong effect on concordance, suggesting concordance fails to account for the holistic distribution of naming. Future research may explore the scope of the warm-cool effect on other measures of communicative efficiency, and the impact of industrialisation on the strength of the effect observed. 
